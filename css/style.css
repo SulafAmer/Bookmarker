@@ -1,0 +1,85 @@
+body{
+    background-color: #F7ECDE;
+}
+.upper-border{
+    border-top: black dotted 2px;
+}
+.bottom-border{
+    border-bottom: black dotted 2px;
+}
+h1{
+    font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+  position: relative;
+  width: fit-content;
+
+}
+h1::before{
+    content: "";
+    height: 20px;
+    background-color: #FEC260;
+    width:270px;
+    position: absolute;
+    bottom: 50px;
+    z-index: -1;
+    transition: all 0.3s;
+}
+h1:hover::before {
+    height: 40px;
+}
+h3{
+ background: -webkit-linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: "Righteous", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+label{
+    font-family: "PT Sans Caption", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.form-control:focus{
+    border-color: orange;
+    box-shadow: 0 0 0 .25rem rgb(248, 210, 138);
+}
+.submit-btn{
+    background-color: rgb(195, 95, 13);
+    color: white;
+}
+.submit-btn:hover{
+        background-color: rgb(163, 81, 13);
+        color: white;
+
+}
+.submit-btn:active{
+  color: black;
+  border: solid 1px black;
+
+}
+.visit-btn{
+    background-color: #8A9E23;
+    color:white;
+}
+.visit-btn:hover{
+    background-color: #8A9E23;
+    color: white;
+}
+.visit-btn.btn:active{
+    background-color: white;
+    color: black;
+}
+.delete-btn{
+    color: white;
+    background-color: #e40721;
+}
+.delete-btn:hover{
+    color: white;
+    background-color:#D30820;
+}
+tr{
+    flex-wrap: wrap;
+}
